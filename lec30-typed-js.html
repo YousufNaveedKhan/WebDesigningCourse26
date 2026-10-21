@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lec30 - Typed JS</title>
+    <style>
+        p {
+            font-size: 26px;
+        }
+    </style>
+</head>
+
+<body>
+    <p>HELLO <span id="element">WORLD</span></p>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/3.0.0/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['WORLD!', 'TEAM!', 'APTECH!'],
+            typeSpeed: 60,
+            backSpeed: 40,
+            loop: true
+        });
+    </script>
+
+</body>
+
+</html>

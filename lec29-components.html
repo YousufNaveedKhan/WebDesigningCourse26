@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lec29 - Components</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container">
+
+        <label for="datepicker1" class="form-label">Datepicker</label>
+        <input type="text" class="form-control w-12" id="datepicker1" data-bs-toggle="datepicker" autocomplete="off"
+            placeholder="Choose date…">
+        <br><br>
+        <label class="form-label">OTP Input</label>
+        <div class="otp" data-bs-otp>
+            <input type="text" class="otp-input" maxlength="6" aria-label="Verification code">
+        </div>
+        <br><b></b>
+        <div>
+            <label for="password1" class="form-label">Password</label>
+            <input type="password" class="form-control" id="password1" placeholder="Enter password">
+            <div class="strength" data-bs-strength>
+                <div class="strength-segment"></div>
+                <div class="strength-segment"></div>
+                <div class="strength-segment"></div>
+                <div class="strength-segment"></div>
+            </div>
+        </div>
+        <br><br>
+        <form class="grid grid-cols-1 gap-5" data-bs-validate validate>
+            <div class="grid gap-5">
+                <div class="form-field md:g-col-6">
+                    <label for="validationCustom01" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="validationCustom01" value="Mark Otto" required
+                        aria-describedby="validationCustom01Feedback">
+                    <div id="validationCustom01Feedback" class="invalid-feedback">Full name is required</div>
+                </div>
+                <div class="form-field md:g-col-6">
+                    <label for="validationCustomUsername" class="form-label">Donation amount</label>
+                    <div class="input-group">
+                        <span class="input-group-text" id="inputGroupPrepend">$</span>
+                        <input type="number" class="form-control" value="100" id="validationCustomUsername"
+                            aria-describedby="inputGroupPrepend validationCustomUsernameFeedback" required>
+                    </div>
+                    <div id="validationCustomUsernameFeedback" class="invalid-feedback">Please enter a donation amount
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label for="validationCustomAddress" class="form-label">Address</label>
+                <input type="text" class="form-control" id="validationCustomAddress" value="1234 Main St" required
+                    aria-describedby="validationCustomAddressFeedback">
+                <div id="validationCustomAddressFeedback" class="invalid-feedback">Please enter a mailing address</div>
+            </div>
+
+            <div class="grid gap-5">
+                <div class="form-field md:g-col-6">
+                    <label for="validationCustom03" class="form-label">City</label>
+                    <input type="text" class="form-control" id="validationCustom03" required
+                        aria-describedby="validationCustom03Feedback">
+                    <div id="validationCustom03Feedback" class="invalid-feedback">Please provide a city</div>
+                </div>
+                <div class="form-field md:g-col-4">
+                    <label for="validationCustom04" class="form-label">State</label>
+                    <select class="form-control" id="validationCustom04" required
+                        aria-describedby="validationCustom04Feedback">
+                        <option selected disabled value="">Choose…</option>
+                        <option>...</option>
+                    </select>
+                    <div id="validationCustom04Feedback" class="invalid-feedback">Please select a state</div>
+                </div>
+                <div class="form-field md:g-col-2">
+                    <label for="validationCustom05" class="form-label">Zip</label>
+                    <input type="text" class="form-control" id="validationCustom05" required
+                        aria-describedby="validationCustom05Feedback">
+                    <div id="validationCustom05Feedback" class="invalid-feedback">Required</div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Shipping method</label>
+                <div class="form-field mb-1">
+                    <input type="radio" id="validationCustomRadio1" class="radio" name="shipping" required>
+                    <div class="form-field-content">
+                        <label for="validationCustomRadio1">Standard</label>
+                        <small class="form-text">Arrives in 5-7 business days.</small>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <input type="radio" id="validationCustomRadio2" class="radio" name="shipping" required>
+                    <div class="form-field-content">
+                        <label for="validationCustomRadio2">Express</label>
+                        <small class="form-text">Arrives in 2-3 business days.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-field">
+                <div class="switch">
+                    <input type="checkbox" id="validationCustomSwitch" role="switch" switch>
+                </div>
+                <label for="validationCustomSwitch">Subscribe to newsletter</label>
+            </div>
+
+            <button class="btn-solid theme-primary justify-self-start" type="submit">Submit form</button>
+        </form>
+        <br><br>
+        <div class="alert theme-warning" role="alert">
+            <p>Something’s wrong, check the fields below and try again.</p>
+            <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+        <br><br>
+        <div id="carouselStacked" class="carousel slide">
+            <div class="d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Top controls</h5>
+                <div>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked"
+                        data-bs-slide="prev">
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked"
+                        data-bs-slide="next">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <div class="carousel-inner rounded-5">
+                <div class="carousel-item active">
+                    <img src="images/abc.jpeg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/abc.jpeg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/abc.jpeg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+        </div>
+        <br><br>
+        <div id="carouselMultiple" class="carousel slide" data-bs-ends="stop"
+            style="--bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
+            <div class="d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Three at a time</h5>
+                <div>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple"
+                        data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple"
+                        data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active"><img src="images/p1.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                <div class="carousel-item"><img src="images/p1.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                <div class="carousel-item"><img src="images/p1.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                <div class="carousel-item"><img src="images/p1.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                <div class="carousel-item"><img src="images/p1.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                <div class="carousel-item"><img src="images/p1.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                <div class="carousel-item"><img src="images/p1.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+            </div>
+        </div>
+        <br><br>
+        <a class="btn-solid theme-primary" data-bs-toggle="drawer" href="#drawerExample" role="button" aria-controls="drawerExample">
+  Link with href
+</a>
+<button class="btn-solid theme-primary" type="button" data-bs-toggle="drawer" data-bs-target="#drawerExample" aria-controls="drawerExample">
+  Button with data-bs-target
+</button>
+
+<dialog class="drawer drawer-start" tabindex="-1" id="drawerExample" aria-labelledby="drawerExampleLabel">
+  <div class="drawer-header">
+    <h5 class="drawer-title" id="drawerExampleLabel">Drawer</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+  </div>
+  <div class="drawer-body">
+    <div>
+      Some text as placeholder. In real life you can have the elements you have chosen. Like, text, images, lists, etc.
+    </div>
+    <div class="mt-3">
+      <button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu">
+        Menu
+      </button>
+      <div class="menu">
+        <a class="menu-item" href="#">Action</a>
+        <a class="menu-item" href="#">Another action</a>
+        <a class="menu-item" href="#">Something else here</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+    </div>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
